@@ -1,0 +1,9 @@
+fastapi	           #the web framework
+uvicorn	           #ASGI server to run the app
+sqlalchemy	       #ORM to talk to Postgres using Python objects
+psycopg2-binary	   #PostgreSQL driver
+python-dotenv	   #load DB credentials from .env
+passlib[bcrypt]	   #hash passwords securely
+python-jose	       #create/verify JWT tokens
+python-multipart   #needed for form-based login
+alembic	           #database migration tool
